@@ -1,26 +1,32 @@
 import Decision from './Decision.jsx'
+import Recommendation from './Recommendation.jsx'
 import SignalTitle from './SignalTitle.jsx'
+import { MarkAllRead, UnreadDot } from './Unread.jsx'
 import {
-  TIMELINE_HREF,
-  actorHref,
-  competitors,
+  GROUPS,
+  allSignals,
   keySignalsFor,
   modelUpdates,
-  platforms,
+  playerHref,
+  playersIn,
   signalDate,
+  signalHref,
+  signalsFor,
 } from './lib.js'
 
-function Card({ actor }) {
-  const { name, move, decision, action } = actor
-  const keySignals = keySignalsFor(actor)
+function Card({ player }) {
+  const { name, status, summary } = player
+  const keySignals = keySignalsFor(player)
+  const emptyText = signalsFor(player).length > 0 ? 'No recent change' : 'No data yet'
 
   return (
     <article className="card">
       <header>
         <h3>
-          <a href={actorHref(actor)}>{name}</a>
+          <a href={playerHref(player)}>{name}</a>
         </h3>
-        <p className="muted">{move}</p>
+        {summary && <p className="muted">{summary.move}</p>}
+        {status === 'pending' && <span className="unverified">Pending</span>}
       </header>
       {keySignals.length > 0 ? (
         <ul className="facts">
@@ -28,7 +34,10 @@ function Card({ actor }) {
             <li key={signal.id}>
               <span className="label">{signal.type}</span>
               <span className="title">
-                <SignalTitle signal={signal} />
+                <UnreadDot signals={[signal]} />
+                <a href={signalHref(signal)}>
+                  <SignalTitle signal={signal} />
+                </a>
               </span>
               <time className="date" dateTime={signal.date}>
                 {signalDate(signal)}
@@ -37,26 +46,15 @@ function Card({ actor }) {
           ))}
         </ul>
       ) : (
-        <p className="facts empty">No recent change</p>
+        <p className="facts empty">{emptyText}</p>
       )}
-      <footer>
-        <Decision value={decision} />
-        <span>{action}</span>
-      </footer>
+      {summary && (
+        <footer>
+          <Decision value={summary.decision} />
+          <span>{summary.action}</span>
+        </footer>
+      )}
     </article>
-  )
-}
-
-function Section({ title, actors }) {
-  return (
-    <section className="section">
-      <h2>{title}</h2>
-      <div className="cards">
-        {actors.map((actor) => (
-          <Card key={actor.slug} actor={actor} />
-        ))}
-      </div>
-    </section>
   )
 }
 
@@ -65,13 +63,20 @@ export default function Overview() {
 
   return (
     <>
-      <h1>
-        <span>What changed.</span> <span>What to do.</span>
-      </h1>
+      <Recommendation />
+      <div className="page-head">
+        <h1>
+          <span>What changed.</span> <span>What to do.</span>
+        </h1>
+        <div className="actions">
+          <MarkAllRead signals={allSignals} />
+        </div>
+      </div>
       {latest && (
-        <a className="latest" href={TIMELINE_HREF}>
+        <a className="latest" href={signalHref(latest)}>
           <span className="muted">Latest model update</span>
           <span className="latest-title">
+            <UnreadDot signals={[latest]} />
             {latest.model}: {latest.title}
           </span>
           <time className="date" dateTime={latest.date}>
@@ -79,8 +84,16 @@ export default function Overview() {
           </time>
         </a>
       )}
-      <Section title="Competitors" actors={competitors} />
-      <Section title="AI platforms" actors={platforms} />
+      {GROUPS.map(({ group, title }) => (
+        <section key={group} className="section">
+          <h2>{title}</h2>
+          <div className="cards">
+            {playersIn('main', group).map((player) => (
+              <Card key={player.id} player={player} />
+            ))}
+          </div>
+        </section>
+      ))}
     </>
   )
 }

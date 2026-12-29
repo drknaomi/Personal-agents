@@ -4,6 +4,7 @@
   --gray-text: #666666;
   --gray-line: #e5e5e5;
   --gray-bg: #f5f5f5;
+  --unread: #ff3b30;
   color-scheme: light;
   font: 15px/1.4 -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;
   color: var(--black);
@@ -76,6 +77,81 @@ h1 span {
   overflow-wrap: anywhere;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dot {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--unread);
+}
+
+.title .dot,
+.latest-title .dot {
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+
+.pill {
+  padding: 7px 14px;
+  border: 1px solid var(--gray-line);
+  border-radius: 999px;
+}
+
+.pill:hover {
+  border-color: var(--gray-text);
+}
+
+.pill[aria-pressed='true'],
+.pill.solid {
+  color: var(--white);
+  background: var(--black);
+  border-color: var(--black);
+}
+
+.pill:disabled,
+.pill[aria-disabled='true'] {
+  color: var(--gray-text);
+  background: var(--gray-line);
+  border-color: var(--gray-line);
+  cursor: default;
+}
+
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.page-head h1 {
+  margin-bottom: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.error {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 /* Layout */
 
 .app {
@@ -87,6 +163,8 @@ h1 span {
 .sidebar {
   position: sticky;
   top: 0;
+  display: flex;
+  flex-direction: column;
   height: 100vh;
   overflow-y: auto;
   padding: 28px 12px;
@@ -110,7 +188,10 @@ h1 span {
 }
 
 .sidebar a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   padding: 9px 12px;
   border-radius: 10px;
 }
@@ -122,6 +203,30 @@ h1 span {
 
 .sidebar a[aria-current] {
   font-weight: 600;
+}
+
+.updater {
+  margin-top: auto;
+  padding: 24px 12px 0;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.updater .pill {
+  background: var(--white);
+  font-size: 14px;
+}
+
+.updater .pill[aria-disabled='true'] {
+  background: var(--gray-line);
+}
+
+.updater p {
+  margin-top: 8px;
+}
+
+.updater p:empty {
+  display: none;
 }
 
 main {
@@ -152,6 +257,30 @@ main {
   color: var(--gray-text);
   background: var(--gray-line);
   border-color: var(--gray-line);
+}
+
+/* Recommendation */
+
+.reco {
+  margin-bottom: 40px;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+.reco a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.untyped {
+  opacity: 0;
+}
+
+/* Underlines must not appear before their words. */
+.reco a:has(.untyped) {
+  text-decoration: none;
 }
 
 /* Overview */
@@ -221,7 +350,19 @@ main {
   letter-spacing: -0.01em;
 }
 
-/* The actor link covers the whole card. */
+/* Each news link stays clickable above the card link. */
+.facts a {
+  position: relative;
+  z-index: 1;
+}
+
+.facts a:hover,
+.digest a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The player link covers the whole card. */
 .card h3 a::after {
   content: '';
   position: absolute;
@@ -258,6 +399,12 @@ main {
   padding: 11px 0;
 }
 
+.facts.empty:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .card footer {
   display: flex;
   align-items: center;
@@ -265,7 +412,7 @@ main {
   font-weight: 500;
 }
 
-/* Actor */
+/* Player */
 
 .digest {
   padding: 20px;
@@ -283,8 +430,22 @@ main {
   margin-top: 12px;
 }
 
+.digest li,
+.digest .line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 .digest li + li {
   margin-top: 6px;
+}
+
+.digest h3 {
+  margin: 12px 0 4px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-text);
 }
 
 .filters {
@@ -292,22 +453,6 @@ main {
   flex-wrap: wrap;
   gap: 8px;
   margin: 28px 0 16px;
-}
-
-.filters button {
-  padding: 7px 14px;
-  border: 1px solid var(--gray-line);
-  border-radius: 999px;
-}
-
-.filters button:hover {
-  border-color: var(--gray-text);
-}
-
-.filters button[aria-pressed='true'] {
-  color: var(--white);
-  background: var(--black);
-  border-color: var(--black);
 }
 
 .signals {
@@ -407,6 +552,64 @@ main {
   color: var(--gray-text);
 }
 
+/* Others */
+
+.add form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto auto;
+  align-items: end;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 20px;
+  background: var(--gray-bg);
+  border: 1px solid var(--gray-line);
+  border-radius: 18px;
+}
+
+.add label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--gray-text);
+}
+
+.add input,
+.add select {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--black);
+  background: var(--white);
+  border: 1px solid var(--gray-line);
+  border-radius: 10px;
+}
+
+.add form .pill {
+  height: 38px;
+}
+
+.add p:not(:empty) {
+  margin-top: 12px;
+}
+
+.other header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.other h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.other .none {
+  padding: 16px 20px;
+}
+
 /* Timeline */
 
 .update {
@@ -438,6 +641,7 @@ main {
 
   .sidebar {
     position: static;
+    display: block;
     height: auto;
     padding: 16px 12px 10px;
     border-right: 0;
@@ -509,13 +713,56 @@ main {
     font-size: 14px;
   }
 
+  .facts li {
+    position: relative;
+  }
+
+  /* In the card margin: the title column is too narrow for a dot. */
+  .facts .dot {
+    position: absolute;
+    top: 17px;
+    left: -12px;
+    margin: 0;
+  }
+
   .facts .label {
     font-size: 13px;
     line-height: 20px;
   }
 
-  .filters button {
+  .pill {
     padding: 10px 14px;
+  }
+
+  .page-head {
+    margin-bottom: 20px;
+  }
+
+  .reco {
+    margin-bottom: 28px;
+    font-size: 18px;
+  }
+
+  .add form {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .add form .pill {
+    height: 44px;
+  }
+
+  .updater {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    margin-top: 8px;
+    padding: 0 8px;
+  }
+
+  .updater p {
+    margin-top: 0;
   }
 
   .signal {

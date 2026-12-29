@@ -1,0 +1,183 @@
+[
+  {
+    "id": "profound",
+    "name": "Profound",
+    "group": "competitor",
+    "url": "https://www.tryprofound.com/",
+    "engines": [],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "adobe-semrush",
+    "name": "Adobe + Semrush",
+    "group": "competitor",
+    "url": "https://www.semrush.com/",
+    "engines": [],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "group": "competitor",
+    "url": "https://www.hubspot.com/products/aeo",
+    "engines": [],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "athenahq",
+    "name": "AthenaHQ",
+    "group": "competitor",
+    "url": "https://athenahq.ai/",
+    "engines": [],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "group": "platform",
+    "url": "https://openai.com/",
+    "engines": [
+      "ChatGPT"
+    ],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "group": "platform",
+    "url": "https://www.google.com/",
+    "engines": [
+      "Gemini",
+      "AI Overviews",
+      "AI Mode"
+    ],
+    "tier": "main",
+    "status": "ready"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "group": "platform",
+    "url": "https://www.perplexity.ai/",
+    "engines": [
+      "Perplexity"
+    ],
+    "tier": "main",
+    "status": "pending"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "group": "platform",
+    "url": "https://www.microsoft.com/",
+    "engines": [
+      "Copilot"
+    ],
+    "tier": "main",
+    "status": "pending"
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "group": "platform",
+    "url": "https://www.meta.com/",
+    "engines": [
+      "Meta AI"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "naver",
+    "name": "Naver",
+    "group": "platform",
+    "url": "https://www.naver.com/",
+    "engines": [
+      "AI Briefing"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "baidu",
+    "name": "Baidu",
+    "group": "platform",
+    "url": "https://www.baidu.com/",
+    "engines": [
+      "ERNIE"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba",
+    "group": "platform",
+    "url": "https://www.alibabagroup.com/",
+    "engines": [
+      "Qwen"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "group": "platform",
+    "url": "https://www.anthropic.com/",
+    "engines": [
+      "Claude"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "group": "platform",
+    "url": "https://x.ai/",
+    "engines": [
+      "Grok"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "group": "platform",
+    "url": "https://www.deepseek.com/",
+    "engines": [
+      "DeepSeek"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "group": "platform",
+    "url": "https://mistral.ai/",
+    "engines": [
+      "Mistral"
+    ],
+    "tier": "other",
+    "status": "pending"
+  },
+  {
+    "id": "exa",
+    "name": "Exa",
+    "group": "platform",
+    "url": "https://exa.ai/",
+    "engines": [
+      "Exa"
+    ],
+    "tier": "other",
+    "status": "pending"
+  }
+]

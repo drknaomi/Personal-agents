@@ -1,93 +1,53 @@
 [
   {
-    "name": "Profound",
-    "slug": "profound",
-    "group": "competitor",
+    "id": "profound",
     "move": "Treats agents as buyers",
     "decision": "Build",
     "action": "Scope personal agent detection",
-    "digest": {
-      "weekOf": "2026-12-14",
-      "items": [
-        "Launch partner for ChatGPT for Marketing",
-        "Agent visits now tied to conversions",
-        "Google AI clicks shown per page"
-      ]
-    }
+    "digest": []
   },
   {
-    "name": "Adobe + Semrush",
-    "slug": "adobe-semrush",
-    "group": "competitor",
+    "id": "adobe-semrush",
     "move": "Links AI to traffic",
     "decision": "Build",
     "action": "Prototype AI-influenced traffic estimate",
-    "digest": {
-      "weekOf": "2026-12-14",
-      "items": [
-        "Published its AI Visibility Data Standard",
-        "Claims 317M+ AI prompts tracked"
-      ]
-    }
+    "digest": []
   },
   {
-    "name": "HubSpot",
-    "slug": "hubspot",
-    "group": "competitor",
+    "id": "hubspot",
     "move": "Puts AEO in CRM",
     "decision": "Watch",
     "action": "Compare entry price with HubSpot",
-    "digest": {
-      "weekOf": "2026-12-28",
-      "items": [
-        "AEO listed at $50 per month",
-        "Six engines, three still in beta",
-        "No AEO role among open jobs"
-      ]
-    }
+    "digest": [
+      {
+        "text": "Six engines, three still in beta",
+        "signalId": "hubspot-six-engines"
+      },
+      {
+        "text": "AEO listed at $50 per month",
+        "signalId": "hubspot-price"
+      }
+    ]
   },
   {
-    "name": "AthenaHQ",
-    "slug": "athenahq",
-    "group": "competitor",
+    "id": "athenahq",
     "move": "Joined Bloomreach",
     "decision": "Watch",
     "action": "Review first joint launch, early 2027",
-    "digest": {
-      "weekOf": "2026-11-16",
-      "items": [
-        "Acquired by Bloomreach",
-        "Head of Sales role opened"
-      ]
-    }
+    "digest": []
   },
   {
-    "name": "OpenAI",
-    "slug": "openai",
-    "group": "platform",
+    "id": "openai",
     "move": "Opens ChatGPT to brands",
     "decision": "Build",
     "action": "Extend ad tracking to new countries",
-    "digest": {
-      "weekOf": "2026-12-14",
-      "items": [
-        "ChatGPT for Marketing launched",
-        "Profound and Ahrefs named as partners"
-      ]
-    }
+    "digest": []
   },
   {
-    "name": "Google",
-    "slug": "google",
-    "group": "platform",
+    "id": "google",
     "move": "Opens its AI data",
     "decision": "Build",
     "action": "Track ads in Google AI Mode",
-    "digest": {
-      "weekOf": "2026-12-07",
-      "items": [
-        "AI search data added to the API"
-      ]
-    }
+    "digest": []
   }
 ]

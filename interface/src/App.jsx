@@ -1,24 +1,65 @@
 import { useEffect, useRef, useSyncExternalStore } from 'react'
-import Actor from './Actor.jsx'
+import Others from './Others.jsx'
 import Overview from './Overview.jsx'
+import Player from './Player.jsx'
 import Timeline from './Timeline.jsx'
-import { TIMELINE_HREF, actorFromHash, actorHref, competitors, platforms } from './lib.js'
+import { UnreadDot } from './Unread.jsx'
+import UpdateButton from './UpdateButton.jsx'
+import {
+  GROUPS,
+  OTHERS_HREF,
+  OVERVIEW_HREF,
+  TIMELINE_HREF,
+  modelUpdates,
+  parseHash,
+  playerHref,
+  playersIn,
+  signalsFor,
+} from './lib.js'
 
-const actorLinks = (actors) =>
-  actors.map((actor) => ({ label: actor.name, href: actorHref(actor) }))
+const others = GROUPS.flatMap(({ group }) => playersIn('other', group))
 
 const MENU = [
-  { title: 'General', links: [{ label: 'Overview', href: '#/' }] },
-  { title: 'Competitors', links: actorLinks(competitors) },
-  { title: 'AI platforms', links: actorLinks(platforms) },
-  { title: 'Models', links: [{ label: 'Timeline', href: TIMELINE_HREF }] },
+  {
+    title: 'General',
+    links: [
+      { label: 'Overview', href: OVERVIEW_HREF, signals: [] },
+      { label: 'Others', href: OTHERS_HREF, signals: others.flatMap(signalsFor) },
+    ],
+  },
+  ...GROUPS.map(({ group, title }) => ({
+    title,
+    links: playersIn('main', group).map((player) => ({
+      label: player.name,
+      href: playerHref(player),
+      signals: signalsFor(player),
+    })),
+  })),
+  { title: 'Models', links: [{ label: 'Timeline', href: TIMELINE_HREF, signals: modelUpdates }] },
 ]
 
-const pageFromHash = (hash) => {
-  const actor = actorFromHash(hash)
-  if (actor) return { name: actor.name, content: <Actor key={actor.slug} actor={actor} /> }
-  if (hash.toLowerCase() === TIMELINE_HREF) return { name: 'Timeline', content: <Timeline /> }
-  return { name: 'Overview', content: <Overview /> }
+function pageFromHash(hash) {
+  const { page, player, signalId } = parseHash(hash)
+  if (player) {
+    return {
+      name: player.name,
+      menuHref: player.tier === 'main' ? playerHref(player) : OTHERS_HREF,
+      signalId,
+      content: <Player key={hash} player={player} signalId={signalId} />,
+    }
+  }
+  if (`#/${page}` === TIMELINE_HREF) {
+    return {
+      name: 'Timeline',
+      menuHref: TIMELINE_HREF,
+      signalId,
+      content: <Timeline signalId={signalId} />,
+    }
+  }
+  if (`#/${page}` === OTHERS_HREF) {
+    return { name: 'Others', menuHref: OTHERS_HREF, content: <Others /> }
+  }
+  return { name: 'Overview', menuHref: OVERVIEW_HREF, content: <Overview /> }
 }
 
 const subscribe = (onChange) => {
@@ -28,7 +69,7 @@ const subscribe = (onChange) => {
 
 export default function App() {
   const hash = useSyncExternalStore(subscribe, () => window.location.hash)
-  const { name: page, content } = pageFromHash(hash)
+  const { name: page, menuHref, signalId, content } = pageFromHash(hash)
   const mainRef = useRef(null)
   const navRef = useRef(null)
   const previousPage = useRef(page)
@@ -41,10 +82,12 @@ export default function App() {
       .scrollIntoView({ block: 'nearest', inline: 'nearest' })
     if (previousPage.current === page) return
     previousPage.current = page
+    // A linked signal takes the focus itself.
+    if (signalId) return
     // Keyboard and screen reader users land on the new page, not on a removed link.
     window.scrollTo(0, 0)
     mainRef.current.focus({ preventScroll: true })
-  }, [page])
+  }, [page, menuHref, signalId])
 
   return (
     <div className="app">
@@ -55,10 +98,10 @@ export default function App() {
             <section key={title}>
               <h2>{title}</h2>
               <ul aria-label={title}>
-                {links.map(({ label, href }) => (
+                {links.map(({ label, href, signals }) => (
                   <li key={href}>
-                    <a href={href} aria-current={label === page ? 'page' : undefined}>
-                      {label}
+                    <a href={href} aria-current={href === menuHref ? 'page' : undefined}>
+                      {label} <UnreadDot signals={signals} />
                     </a>
                   </li>
                 ))}
@@ -66,6 +109,7 @@ export default function App() {
             </section>
           ))}
         </div>
+        <UpdateButton />
       </nav>
       <main ref={mainRef} tabIndex={-1}>
         {content}
