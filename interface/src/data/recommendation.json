@@ -1,0 +1,12 @@
+{
+  "weekOf": "2026-12-28",
+  "focus": [
+    "ChatGPT ad tracking",
+    "personal agent detection"
+  ],
+  "impact": "how Peec covers paid answers and agent visits",
+  "signalIds": [
+    "openai-ads-89",
+    "profound-personal-agents"
+  ]
+}
