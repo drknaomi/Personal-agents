@@ -1,43 +1,41 @@
 [
   {
     "name": "Profound",
-    "move": "Sample move",
+    "move": "Treats agents as buyers",
     "decision": "Build",
-    "action": "Sample next action",
+    "action": "Scope personal agent detection",
     "digest": {
-      "weekOf": "2026-12-28",
+      "weekOf": "2026-12-14",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two",
-        "Sample digest line three"
+        "Launch partner for ChatGPT for Marketing",
+        "Agent visits now tied to conversions",
+        "Google AI clicks shown per page"
       ]
     }
   },
   {
     "name": "Semrush",
-    "move": "Sample move",
-    "decision": "Watch",
-    "action": "Sample next action",
+    "move": "Links AI to traffic",
+    "decision": "Build",
+    "action": "Prototype AI-influenced traffic estimate",
     "digest": {
-      "weekOf": "2026-12-28",
+      "weekOf": "2026-12-14",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two",
-        "Sample digest line three"
+        "Published its AI Visibility Data Standard",
+        "Claims 317M+ AI prompts tracked"
       ]
     }
   },
   {
     "name": "AthenaHQ",
-    "move": "Sample move",
-    "decision": "Ignore",
-    "action": "Sample next action",
+    "move": "Joined Bloomreach",
+    "decision": "Watch",
+    "action": "Review first joint launch, early 2027",
     "digest": {
-      "weekOf": "2026-12-28",
+      "weekOf": "2026-11-16",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two",
-        "Sample digest line three"
+        "Acquired by Bloomreach",
+        "Head of Sales role opened"
       ]
     }
   }

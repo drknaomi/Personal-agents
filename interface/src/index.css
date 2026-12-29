@@ -304,6 +304,7 @@ main {
 }
 
 .signal .title button {
+  margin-right: 8px;
   text-align: left;
   font-weight: 500;
 }
@@ -327,7 +328,6 @@ main {
 
 .unverified {
   display: inline-block;
-  margin-left: 8px;
   padding: 0 7px;
   border: 1px solid var(--gray-text);
   border-radius: 999px;
@@ -346,6 +346,28 @@ main {
 
 .why {
   grid-column: 2 / -1;
+  color: var(--gray-text);
+}
+
+.why ul {
+  margin: 8px 0;
+}
+
+/* Job links stay clickable above the row button. */
+.why a {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 3px 0;
+  color: var(--black);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.change {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
   color: var(--gray-text);
 }
 

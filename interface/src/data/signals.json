@@ -1,80 +1,438 @@
 [
   {
-    "id": "profound-1",
+    "id": "profound-chatgpt-marketing",
     "competitor": "Profound",
     "type": "Release",
-    "title": "Sample release title",
+    "title": "Launch partner, ChatGPT for Marketing",
     "date": "2026-12-18",
     "dateType": "published",
-    "why": "Sample reason for this release.",
-    "decision": "Build",
-    "sourceUrl": "https://example.com/profound-1",
-    "verified": true,
-    "key": true
-  },
-  {
-    "id": "profound-2",
-    "competitor": "Profound",
-    "type": "Pricing",
-    "title": "Sample pricing title",
-    "date": "2026-12-29",
-    "dateType": "seen",
-    "why": "Sample reason for this pricing change.",
+    "why": "Its plugin ranks projects and measures results inside ChatGPT; Peec already has a ChatGPT plugin.",
     "decision": "Watch",
-    "sourceUrl": "https://example.com/profound-2",
-    "verified": false,
-    "key": true
+    "sourceUrl": "https://www.tryprofound.com/blog/chatgpt-for-marketing-launch-features-profound-plugin",
+    "verified": true,
+    "key": false
   },
   {
-    "id": "semrush-1",
-    "competitor": "Semrush",
-    "type": "Hire",
-    "title": "Sample hire title",
+    "id": "profound-coding-agents",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Coding Agent Experience",
     "date": "2026-12-10",
     "dateType": "published",
-    "why": "Sample reason for this hire.",
+    "why": "Shows how often coding agents pick a product and why; Peec Agent simulation covers much of this.",
     "decision": "Watch",
-    "sourceUrl": "https://example.com/semrush-1",
+    "sourceUrl": "https://www.tryprofound.com/newsroom/profound-launches-ai-coding-agent-experience-to-help-companies-win-more-product-recommendations",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "profound-personal-agents",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Personal Agent Experience",
+    "date": "2026-12-03",
+    "dateType": "published",
+    "why": "Detects agents that browse like humans; Peec docs only describe detection from server logs.",
+    "decision": "Build",
+    "sourceUrl": "https://www.tryprofound.com/newsroom/profound-unveils-personal-agent-experience-to-track-ai-shoppers-as-business-to-agent-commerce-takes-off",
     "verified": true,
     "key": true
   },
   {
-    "id": "semrush-2",
-    "competitor": "Semrush",
-    "type": "Market",
-    "title": "Sample market title",
+    "id": "profound-amazon",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Amazon listing updates from Profound",
     "date": "2026-11-24",
     "dateType": "published",
-    "why": "Sample reason for this market signal.",
-    "decision": "Ignore",
-    "sourceUrl": "https://example.com/semrush-2",
+    "why": "Moves from insight to execution on marketplaces, with approval before each change.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/blog/introducing-the-amazon-pdp-integration-in-profound",
     "verified": true,
     "key": false
   },
   {
-    "id": "athenahq-1",
-    "competitor": "AthenaHQ",
-    "type": "Voice",
-    "title": "Sample user voice title",
-    "date": "2026-12-03",
-    "dateType": "seen",
-    "why": "Sample reason for this user feedback.",
-    "decision": "Ignore",
-    "sourceUrl": "https://example.com/athenahq-1",
-    "verified": false,
+    "id": "profound-prompt-analysis",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Prompt Analysis by buying stage",
+    "date": "2026-11-13",
+    "dateType": "published",
+    "why": "Splits AI demand by stage; Peec shows prompt volume as a 1–5 score.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/changelog#know-the-prompts-to-track-with-prompt-analysis-email-with",
+    "verified": true,
     "key": false
   },
   {
-    "id": "athenahq-2",
-    "competitor": "AthenaHQ",
+    "id": "profound-ads",
+    "competitor": "Profound",
     "type": "Release",
-    "title": "Sample older release title",
-    "date": "2026-09-01",
+    "title": "Profound Ads beta",
+    "date": "2026-11-06",
     "dateType": "published",
-    "why": "Sample reason for this older release.",
+    "why": "Runs paid campaigns from AI visibility data; Peec only monitors ads.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/changelog#track-muse-spark-admin-allowlist-for-integrations-and-more-in",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "profound-agents",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Agents built in plain language",
+    "date": "2026-10-16",
+    "dateType": "published",
+    "why": "Agents now start on events such as a visibility drop; Peec routines run on a schedule.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/blog/introducing-the-next-generation-of-marketing-agents",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "profound-bot-rendering",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Dynamic Bot Rendering",
+    "date": "2026-10-11",
+    "dateType": "published",
+    "why": "Serves AI bots a fully rendered page; Peec already offers Agent surface.",
     "decision": "Ignore",
-    "sourceUrl": "https://example.com/athenahq-2",
+    "sourceUrl": "https://www.tryprofound.com/blog/introducing-dynamic-bot-rendering",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "profound-seo-data",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Moz SEO data in Pages",
+    "date": "2026-10-09",
+    "dateType": "published",
+    "why": "Adds keywords and page authority next to AI visibility; Peec relies on Search Console.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/changelog#seo-data-is-now-in-profound-analyze-dashboards-with-your",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "profound-trial-removed",
+    "competitor": "Profound",
+    "type": "Pricing",
+    "title": "Free trial removed",
+    "date": "2026-11-23",
+    "dateType": "seen",
+    "why": "After Starter and Growth ended in September, no self-serve entry remains.",
+    "decision": "Watch",
+    "sourceUrl": "https://pricingsaas.com/companies/tryprofound/diffs/2026W48",
+    "verified": false,
+    "key": true,
+    "before": "7-day free trial",
+    "after": "Enterprise, custom quote"
+  },
+  {
+    "id": "profound-hire-europe",
+    "competitor": "Profound",
+    "type": "Hire",
+    "title": "Expanding into continental Europe",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Four solutions roles opened Dec 7 for French, Italian, Spanish and German speakers. Suggests a local-language enterprise push in Europe.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/careers",
+    "verified": true,
+    "key": true,
+    "team": "Sales",
+    "evidence": [
+      {
+        "title": "Solutions Consultant (French-speaking)",
+        "url": "https://www.tryprofound.com/careers/d8141f82-4cad-45e2-88c9-11ab7ee238f4"
+      },
+      {
+        "title": "Solutions Consultant (Italian-speaking)",
+        "url": "https://www.tryprofound.com/careers/c5cb8475-1712-41fd-84a1-bf1c7c8b24ae"
+      },
+      {
+        "title": "Solutions Consultant (Spanish-speaking)",
+        "url": "https://www.tryprofound.com/careers/dd6638e1-5111-412a-b1be-fbcd9404e3a3"
+      },
+      {
+        "title": "Solutions Consultant, Berlin (German-speaking)",
+        "url": "https://www.tryprofound.com/careers/58a5d288-855e-4693-927f-9d5d3601d816"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "profound-hire-partners",
+    "competitor": "Profound",
+    "type": "Hire",
+    "title": "Building a partner sales channel",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Open roles cover AWS co-selling, private equity funds and global integrators. Suggests growth through partners, not only direct sales.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/careers",
+    "verified": true,
+    "key": false,
+    "team": "Sales",
+    "evidence": [
+      {
+        "title": "VP, Strategic Partnerships",
+        "url": "https://www.tryprofound.com/careers/816c2ab6-7398-4cd8-b1b5-695d4673b476"
+      },
+      {
+        "title": "PE Partnerships Lead",
+        "url": "https://www.tryprofound.com/careers/c418a26c-d5d4-4d2a-aaa6-471e2293a109"
+      },
+      {
+        "title": "Partner Success Manager",
+        "url": "https://www.tryprofound.com/careers/fe66d0f7-9bc5-4d90-8b60-e3310f69ccbe"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "profound-hire-selfserve",
+    "competitor": "Profound",
+    "type": "Hire",
+    "title": "Rebuilding self-serve onboarding",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Two roles mention self-serve, one aimed at founders and solo marketers. Suggests cheaper plans could return.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.tryprofound.com/careers",
+    "verified": true,
+    "key": false,
+    "team": "Engineering",
+    "evidence": [
+      {
+        "title": "Tech Lead Manager, Product Growth",
+        "url": "https://www.tryprofound.com/careers/1e4063f7-e1dc-4f2d-aa56-9ab9c212baf0"
+      },
+      {
+        "title": "Product Manager, Core Product",
+        "url": "https://www.tryprofound.com/careers/adddabcb-5b53-481e-af11-27944c4aa907"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "semrush-assistant",
+    "competitor": "Semrush",
+    "type": "Release",
+    "title": "Adobe Brand Visibility MCP and assistant",
+    "date": "2026-11-30",
+    "dateType": "published",
+    "why": "Adds chat, MCP and custom dashboards; Peec already has all three.",
+    "decision": "Ignore",
+    "sourceUrl": "https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "semrush-influenced-traffic",
+    "competitor": "Semrush",
+    "type": "Release",
+    "title": "AI-influenced traffic metric",
+    "date": "2026-11-23",
+    "dateType": "published",
+    "why": "Estimates direct and branded visits that AI answers cause; Peec docs say it cannot measure these directly.",
+    "decision": "Build",
+    "sourceUrl": "https://www.semrush.com/news/478832-semrushs-new-topics-layer-helps-marketers-measure-brand-visibility-across-google-and-ai-search-in-one-view/",
     "verified": true,
     "key": true
+  },
+  {
+    "id": "semrush-personal-agents",
+    "competitor": "Semrush",
+    "type": "Release",
+    "title": "Personal agent tracking, Adobe CDN",
+    "date": "2026-11-20",
+    "dateType": "published",
+    "why": "Shows ChatGPT Agent and Muse visits, only for Adobe-managed CDN customers.",
+    "decision": "Build",
+    "sourceUrl": "https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes",
+    "verified": true,
+    "key": true
+  },
+  {
+    "id": "semrush-experiments",
+    "competitor": "Semrush",
+    "type": "Release",
+    "title": "Longer optimization experiment reports",
+    "date": "2026-10-30",
+    "dateType": "published",
+    "why": "Tracks citation-rate change after a fix, with PDF export; close to the Peec impact chart.",
+    "decision": "Watch",
+    "sourceUrl": "https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "semrush-advanced-price",
+    "competitor": "Semrush",
+    "type": "Pricing",
+    "title": "Advanced plan price public again",
+    "date": "2026-12-07",
+    "dateType": "seen",
+    "why": "Hidden since October; returns at the same $549, with 200 daily prompts instead of unlimited.",
+    "decision": "Watch",
+    "sourceUrl": "https://pricingsaas.com/companies/semrush/diffs/2026W50",
+    "verified": false,
+    "key": false,
+    "before": "Custom quote",
+    "after": "$549/mo"
+  },
+  {
+    "id": "semrush-prompt-limits",
+    "competitor": "Semrush",
+    "type": "Pricing",
+    "title": "Adobe enforces contracted prompt limits",
+    "date": "2026-12-02",
+    "dateType": "published",
+    "why": "Customers at their limit must delete prompts or buy more.",
+    "decision": "Watch",
+    "sourceUrl": "https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes",
+    "verified": true,
+    "key": false,
+    "before": null,
+    "after": "Contracted prompt limit"
+  },
+  {
+    "id": "semrush-startups",
+    "competitor": "Semrush",
+    "type": "Pricing",
+    "title": "Free year for eligible startups",
+    "date": "2026-11-09",
+    "dateType": "published",
+    "why": "Targets startups under five years old with less than $15 million raised.",
+    "decision": "Watch",
+    "sourceUrl": "https://www.semrush.com/news/477318-build-what-matters-get-found-everywhere-semrush-part-of-new-adobe-for-startups-program/",
+    "verified": true,
+    "key": false,
+    "before": null,
+    "after": "12 months free"
+  },
+  {
+    "id": "semrush-hire-abv",
+    "competitor": "Semrush",
+    "type": "Hire",
+    "title": "Building Adobe Brand Visibility",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Three roles own the product formed with Semrush Enterprise. Suggests deeper CMS and analytics links, plus personal agent optimization.",
+    "decision": "Watch",
+    "sourceUrl": "https://careers.adobe.com/us/en/search-results?keywords=%22brand%20visibility%22",
+    "verified": true,
+    "key": true,
+    "team": "Product",
+    "evidence": [
+      {
+        "title": "Principal Product Manager, AI Brand Visibility",
+        "url": "https://careers.adobe.com/us/en/job/R170555/"
+      },
+      {
+        "title": "Senior Product Manager, AI Brand Visibility",
+        "url": "https://careers.adobe.com/us/en/job/R170560/"
+      },
+      {
+        "title": "GEO Domain Expert",
+        "url": "https://careers.adobe.com/us/en/job/R174213/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "semrush-hire-presales",
+    "competitor": "Semrush",
+    "type": "Hire",
+    "title": "Scaling enterprise pre-sales, Americas",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Two managers will lead solutions teams for Semrush Enterprise. Suggests a focus on large, multi-region accounts.",
+    "decision": "Watch",
+    "sourceUrl": "https://careers.adobe.com/us/en/search-results?keywords=semrush",
+    "verified": true,
+    "key": false,
+    "team": "Sales",
+    "evidence": [
+      {
+        "title": "Solutions Consulting Manager (R173693)",
+        "url": "https://careers.adobe.com/us/en/job/R173693/"
+      },
+      {
+        "title": "Solutions Consulting Manager (R173687)",
+        "url": "https://careers.adobe.com/us/en/job/R173687/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "athenahq-bloomreach",
+    "competitor": "AthenaHQ",
+    "type": "Market",
+    "title": "Acquired by Bloomreach",
+    "date": "2026-11-16",
+    "dateType": "published",
+    "why": "Terms undisclosed; the first joint launches are due in early 2027.",
+    "decision": "Watch",
+    "sourceUrl": "https://athenahq.ai/announcement",
+    "verified": true,
+    "key": true
+  },
+  {
+    "id": "athenahq-youtube",
+    "competitor": "AthenaHQ",
+    "type": "Release",
+    "title": "YouTube citations by channel and moment",
+    "date": "2026-10-30",
+    "dateType": "published",
+    "why": "Shows the exact second AI cites; Peec covers channels, but its docs mention no timestamps.",
+    "decision": "Watch",
+    "sourceUrl": "https://athenahq.ai/blog/youtube-citations-in-ai-search/",
+    "verified": true,
+    "key": true
+  },
+  {
+    "id": "athenahq-pricing",
+    "competitor": "AthenaHQ",
+    "type": "Pricing",
+    "title": "Free plan, Starter at $295",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Current price only; no reliable earlier price was found.",
+    "decision": "Watch",
+    "sourceUrl": "https://athenahq.ai/plans",
+    "verified": true,
+    "key": false,
+    "before": null,
+    "after": "$295/mo"
+  },
+  {
+    "id": "athenahq-hire-enterprise",
+    "competitor": "AthenaHQ",
+    "type": "Hire",
+    "title": "Moving into B2C enterprise brands",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "A sales head must reach $10M ARR, alongside an enterprise seller. Suggests cross-selling to Bloomreach customers.",
+    "decision": "Watch",
+    "sourceUrl": "https://athenahq.ai/careers",
+    "verified": true,
+    "key": true,
+    "team": "Sales",
+    "evidence": [
+      {
+        "title": "Head of Sales & Business Development",
+        "url": "https://jobs.ashbyhq.com/athena-hq/b30d1060-afb7-4cfd-af85-ddd7e41ebefe"
+      },
+      {
+        "title": "Enterprise Account Executive",
+        "url": "https://jobs.ashbyhq.com/athena-hq/d26dbfbd-85f3-4a71-a7f0-4ce52202a918"
+      }
+    ],
+    "confidence": "medium"
   }
 ]

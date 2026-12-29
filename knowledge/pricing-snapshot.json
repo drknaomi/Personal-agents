@@ -1,0 +1,153 @@
+{
+  "capturedOn": "2026-12-29",
+  "notes": [
+    "Read from each vendor's public pricing page on the capture date.",
+    "Semrush serves localized prices: GBP was displayed. Compare with a GBP reading next time.",
+    "null means the vendor does not publish the value."
+  ],
+  "competitors": {
+    "Profound": {
+      "sourceUrl": "https://www.tryprofound.com/pricing",
+      "freeTrial": false,
+      "plans": [
+        {
+          "name": "Enterprise",
+          "currency": null,
+          "monthly": null,
+          "annualPerMonth": null,
+          "quoteOnly": true,
+          "limits": {
+            "prompts": "Custom",
+            "answerEngines": 11,
+            "seats": "Unlimited"
+          }
+        }
+      ],
+      "faqNote": "Starter and Growth retired in September 2026; $399 and $499 are the prices the FAQ associates with them. FAQ last updated 2026-11-16."
+    },
+    "Semrush": {
+      "sourceUrl": "https://www.semrush.com/pricing/seo-ai-search/",
+      "aiSourceUrl": "https://www.semrush.com/pricing/ai/",
+      "freeTrial": "7 days",
+      "plans": [
+        {
+          "name": "Free",
+          "currency": "USD",
+          "monthly": 0,
+          "annualPerMonth": 0,
+          "quoteOnly": false,
+          "limits": {
+            "reportsPerDay": 10,
+            "projects": 1
+          }
+        },
+        {
+          "name": "SEO",
+          "currency": "GBP",
+          "monthly": 113,
+          "annualPerMonth": 95.07,
+          "quoteOnly": false,
+          "limits": {
+            "websites": 5,
+            "keywords": 500
+          }
+        },
+        {
+          "name": "Starter (SEO + AI Search)",
+          "currency": "GBP",
+          "monthly": 161,
+          "annualPerMonth": 133.84,
+          "quoteOnly": false,
+          "limits": {
+            "dailyPrompts": 50,
+            "websites": 5,
+            "keywords": 500
+          }
+        },
+        {
+          "name": "Pro+ (SEO + AI Search)",
+          "currency": "GBP",
+          "monthly": 242,
+          "annualPerMonth": 201.09,
+          "quoteOnly": false,
+          "limits": {
+            "dailyPrompts": 100,
+            "websites": 15,
+            "keywords": 1500
+          }
+        },
+        {
+          "name": "Advanced (SEO + AI Search)",
+          "currency": "GBP",
+          "monthly": 444,
+          "annualPerMonth": 369.23,
+          "quoteOnly": false,
+          "limits": {
+            "dailyPrompts": 200,
+            "websites": 40,
+            "keywords": 5000
+          }
+        },
+        {
+          "name": "AI Visibility Base",
+          "currency": "GBP",
+          "monthly": null,
+          "annualPerMonth": 80.22,
+          "quoteOnly": false,
+          "limits": {
+            "dailyPrompts": 25,
+            "domains": 1
+          }
+        },
+        {
+          "name": "Enterprise",
+          "currency": null,
+          "monthly": null,
+          "annualPerMonth": null,
+          "quoteOnly": true,
+          "limits": {
+            "prompts": "Custom"
+          }
+        }
+      ]
+    },
+    "AthenaHQ": {
+      "sourceUrl": "https://athenahq.ai/plans",
+      "freeTrial": false,
+      "plans": [
+        {
+          "name": "Essential",
+          "currency": "USD",
+          "monthly": 0,
+          "annualPerMonth": 0,
+          "quoteOnly": false,
+          "limits": {
+            "credits": 300
+          }
+        },
+        {
+          "name": "Starter",
+          "currency": "USD",
+          "monthly": 295,
+          "annualPerMonth": null,
+          "quoteOnly": false,
+          "limits": {
+            "creditsPerMonth": 3600,
+            "seats": "Unlimited"
+          }
+        },
+        {
+          "name": "Enterprise",
+          "currency": null,
+          "monthly": null,
+          "annualPerMonth": null,
+          "quoteOnly": true,
+          "limits": {
+            "credits": "Custom"
+          }
+        }
+      ],
+      "note": "The page advertises 17% off annual billing without a readable annual amount."
+    }
+  }
+}

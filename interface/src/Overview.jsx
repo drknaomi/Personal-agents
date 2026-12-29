@@ -1,4 +1,5 @@
 import Decision from './Decision.jsx'
+import SignalTitle from './SignalTitle.jsx'
 import { competitorHref, competitors, keySignalsFor, signalDate } from './lib.js'
 
 function Card({ competitor }) {
@@ -18,7 +19,9 @@ function Card({ competitor }) {
           {keySignals.map((signal) => (
             <li key={signal.id}>
               <span className="label">{signal.type}</span>
-              <span className="title">{signal.title}</span>
+              <span className="title">
+                <SignalTitle signal={signal} />
+              </span>
               <time className="date" dateTime={signal.date}>
                 {signalDate(signal)}
               </time>

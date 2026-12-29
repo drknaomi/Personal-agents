@@ -1,6 +1,13 @@
 import { useState } from 'react'
 import Decision from './Decision.jsx'
+import SignalTitle from './SignalTitle.jsx'
 import { FILTERS, formatDate, signalDate, signalsFor } from './lib.js'
+
+const CONFIDENCE = {
+  high: 'High confidence',
+  medium: 'Medium confidence',
+  low: 'Low confidence',
+}
 
 function Signal({ signal }) {
   const [open, setOpen] = useState(false)
@@ -16,7 +23,7 @@ function Signal({ signal }) {
           aria-controls={whyId}
           onClick={() => setOpen(!open)}
         >
-          {signal.title}
+          <SignalTitle signal={signal} />
         </button>
         {!signal.verified && <span className="unverified">Unverified</span>}
       </span>
@@ -33,9 +40,25 @@ function Signal({ signal }) {
         Source
       </a>
       <Decision value={signal.decision} />
-      <p className="why" id={whyId} hidden={!open}>
-        {signal.why}
-      </p>
+      <div className="why" id={whyId} hidden={!open}>
+        <p>{signal.why}</p>
+        {signal.evidence && (
+          <>
+            <ul>
+              {signal.evidence.map((job) => (
+                <li key={job.url}>
+                  <a href={job.url} target="_blank" rel="noreferrer">
+                    {job.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p>
+              {signal.team} · {CONFIDENCE[signal.confidence]}
+            </p>
+          </>
+        )}
+      </div>
     </li>
   )
 }
