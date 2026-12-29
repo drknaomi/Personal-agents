@@ -1,0 +1,80 @@
+[
+  {
+    "id": "profound-1",
+    "competitor": "Profound",
+    "type": "Release",
+    "title": "Sample release title",
+    "date": "2026-12-18",
+    "dateType": "published",
+    "why": "Sample reason for this release.",
+    "decision": "Build",
+    "sourceUrl": "https://example.com/profound-1",
+    "verified": true,
+    "key": true
+  },
+  {
+    "id": "profound-2",
+    "competitor": "Profound",
+    "type": "Pricing",
+    "title": "Sample pricing title",
+    "date": "2026-12-29",
+    "dateType": "seen",
+    "why": "Sample reason for this pricing change.",
+    "decision": "Watch",
+    "sourceUrl": "https://example.com/profound-2",
+    "verified": false,
+    "key": true
+  },
+  {
+    "id": "semrush-1",
+    "competitor": "Semrush",
+    "type": "Hire",
+    "title": "Sample hire title",
+    "date": "2026-12-10",
+    "dateType": "published",
+    "why": "Sample reason for this hire.",
+    "decision": "Watch",
+    "sourceUrl": "https://example.com/semrush-1",
+    "verified": true,
+    "key": true
+  },
+  {
+    "id": "semrush-2",
+    "competitor": "Semrush",
+    "type": "Market",
+    "title": "Sample market title",
+    "date": "2026-11-24",
+    "dateType": "published",
+    "why": "Sample reason for this market signal.",
+    "decision": "Ignore",
+    "sourceUrl": "https://example.com/semrush-2",
+    "verified": true,
+    "key": false
+  },
+  {
+    "id": "athenahq-1",
+    "competitor": "AthenaHQ",
+    "type": "Voice",
+    "title": "Sample user voice title",
+    "date": "2026-12-03",
+    "dateType": "seen",
+    "why": "Sample reason for this user feedback.",
+    "decision": "Ignore",
+    "sourceUrl": "https://example.com/athenahq-1",
+    "verified": false,
+    "key": false
+  },
+  {
+    "id": "athenahq-2",
+    "competitor": "AthenaHQ",
+    "type": "Release",
+    "title": "Sample older release title",
+    "date": "2026-09-01",
+    "dateType": "published",
+    "why": "Sample reason for this older release.",
+    "decision": "Ignore",
+    "sourceUrl": "https://example.com/athenahq-2",
+    "verified": true,
+    "key": true
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Profound",
+    "move": "Sample move",
+    "decision": "Build",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two",
+        "Sample digest line three"
+      ]
+    }
+  },
+  {
+    "name": "Semrush",
+    "move": "Sample move",
+    "decision": "Watch",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two",
+        "Sample digest line three"
+      ]
+    }
+  },
+  {
+    "name": "AthenaHQ",
+    "move": "Sample move",
+    "decision": "Ignore",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two",
+        "Sample digest line three"
+      ]
+    }
+  }
+]
