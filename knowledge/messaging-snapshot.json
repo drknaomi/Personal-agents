@@ -1,0 +1,102 @@
+{
+  "capturedOn": "2026-12-29",
+  "notes": [
+    "Quotes are excerpts of fewer than 15 words. claimedCategory and target are our reading of the quoted text.",
+    "before is null everywhere: web.archive.org answered 429 (too many requests), so no earlier text was read. No shift is claimed.",
+    "archiveToCompare lists captures that archive.org reports as existing. They were not opened."
+  ],
+  "pages": {
+    "Peec AI": {
+      "sourceUrl": "https://peec.ai/",
+      "pageTitle": "Peec AI - AI Search Platform for Marketing Teams",
+      "headline": "Be chosen by people and their agents.",
+      "subtitle": "Peec AI shows how agents see your brand and use your site",
+      "claimedCategory": "AI search platform",
+      "categoryEvidence": "AI Search Platform for Marketing Teams",
+      "target": "Marketing teams",
+      "targetEvidence": "AI Search Platform for Marketing Teams",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20261003202937/https://peec.ai/"
+    },
+    "Profound": {
+      "sourceUrl": "https://www.tryprofound.com/",
+      "pageTitle": "The AI Platform to Power Your Marketing | Profound",
+      "headline": "The B2A marketing platform to win [rotating AI engine]",
+      "subtitle": "Profound's AI Marketer is how the world's top brands go business-to-agent.",
+      "claimedCategory": "B2A (business-to-agent) marketing platform",
+      "categoryEvidence": "The B2A marketing platform",
+      "target": "Large brands",
+      "targetEvidence": "the world's top brands",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20260923214539/https://www.tryprofound.com/"
+    },
+    "Adobe + Semrush": {
+      "sourceUrl": "https://www.semrush.com/",
+      "pageTitle": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
+      "headline": "Be found and chosen everywhere search happens",
+      "subtitle": "The leading platform to grow and measure brand visibility",
+      "claimedCategory": "Brand visibility platform, SEO and AI search",
+      "categoryEvidence": "The unified SEO and AI search solution",
+      "target": "Not stated in the headline or subtitle",
+      "targetEvidence": null,
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20261002005810/https://www.semrush.com/"
+    },
+    "HubSpot AEO": {
+      "sourceUrl": "https://www.hubspot.com/products/aeo",
+      "pageTitle": "HubSpot AEO | AEO Tools to Track & Improve Your AI Visibility",
+      "headline": "Answer Engine Optimization Software",
+      "subtitle": "HubSpot's AEO software tracks your brand across six answer engines",
+      "claimedCategory": "AEO",
+      "categoryEvidence": "Answer Engine Optimization Software",
+      "target": "Any marketer, no expertise needed",
+      "targetEvidence": "built so any marketer can get started",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20261001202543/https://www.hubspot.com/products/aeo"
+    },
+    "HubSpot": {
+      "sourceUrl": "https://www.hubspot.com/",
+      "pageTitle": "HubSpot | Software & Tools for your Business - Homepage",
+      "headline": "Build demand, win deals, and delight customers — all on one platform",
+      "subtitle": "HubSpot aligns marketing, sales, and service around your customer data",
+      "claimedCategory": "Customer platform",
+      "categoryEvidence": "The HubSpot Customer Platform",
+      "target": "Marketing, sales and service teams",
+      "targetEvidence": "aligns marketing, sales, and service",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20261002000312/https://www.hubspot.com/"
+    },
+    "AthenaHQ": {
+      "sourceUrl": "https://athenahq.ai/",
+      "pageTitle": "AthenaHQ | Agents to Win on AI Search",
+      "headline": "Become the Brand AI Trusts",
+      "subtitle": "See, Act, and Win on AI Search and Beyond",
+      "claimedCategory": "AEO and GEO platform",
+      "categoryEvidence": "a leading AEO & GEO platform",
+      "target": "Commercial and enterprise businesses",
+      "targetEvidence": "trusted by commercial & enterprise businesses",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": "http://web.archive.org/web/20261003135516/https://athenahq.ai/"
+    },
+    "Adobe Brand Visibility": {
+      "sourceUrl": "https://experienceleague.adobe.com/en/docs/brand-visibility/using/home",
+      "pageTitle": "Adobe Brand Visibility | Adobe Brand Visibility",
+      "headline": "Adobe Brand Visibility",
+      "subtitle": "a generative AI-first application for Generative Engine Optimization",
+      "claimedCategory": "GEO",
+      "categoryEvidence": "application for Generative Engine Optimization",
+      "target": "Brands",
+      "targetEvidence": "designed to help brands enhance their visibility",
+      "before": null,
+      "shift": false,
+      "archiveToCompare": null,
+      "note": "Documentation page. The product page on business.adobe.com did not respond."
+    }
+  }
+}

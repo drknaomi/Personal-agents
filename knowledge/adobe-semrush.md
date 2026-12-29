@@ -1,4 +1,4 @@
-# Semrush
+# Adobe + Semrush
 
 Period: September 30 to December 29, 2026. Captured December 29, 2026.
 
@@ -11,8 +11,11 @@ Period: September 30 to December 29, 2026. Captured December 29, 2026.
 ### Release
 
 - **Adobe Brand Visibility MCP and assistant** (2026-11-30, Ignore). Adds chat, MCP and custom dashboards; Peec already has all three. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
+- **Fact-checking for ChatGPT brand claims** (2026-11-30, Ignore). Checks claims against brand and third-party sources; Peec already has fact-checking. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
 - **AI-influenced traffic metric** (2026-11-23, Build, key). Estimates direct and branded visits that AI answers cause; Peec docs say it cannot measure these directly. [Source](https://www.semrush.com/news/478832-semrushs-new-topics-layer-helps-marketers-measure-brand-visibility-across-google-and-ai-search-in-one-view/)
 - **Personal agent tracking, Adobe CDN** (2026-11-20, Build, key). Shows ChatGPT Agent and Muse visits, only for Adobe-managed CDN customers. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
+- **Deployable freshness and metadata fixes** (2026-11-20, Watch). Refreshes old content, H1s and meta tags on site; Peec pushes changes through CMS connectors. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
+- **Briefs for Reddit and YouTube** (2026-11-20, Ignore). Gives ready-to-use briefs for offsite sources; Peec already writes social content briefs. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
 - **Longer optimization experiment reports** (2026-10-30, Watch). Tracks citation-rate change after a fix, with PDF export; close to the Peec impact chart. [Source](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/release-notes)
 
 ### Pricing
@@ -39,14 +42,13 @@ Read on December 29, 2026: [changelog](https://peec.ai/changelog) and [docs](htt
 
 ## Scope
 
-AI visibility only. Semrush belongs to Adobe since April 28, 2026. Semrush Enterprise is being combined with Adobe LLM Optimizer as Adobe Brand Visibility, so Adobe release notes and Adobe careers are used as official sources.
+AI visibility only. Semrush belongs to Adobe since April 28, 2026. Semrush Enterprise is being combined with Adobe LLM Optimizer as Adobe Brand Visibility, so Adobe release notes and Adobe careers are used as official sources. The product was called LLM Optimizer until August 2026.
 
 ## Read and left out
 
 - [AI Visibility Data Standard](https://www.semrush.com/news/482604-semrush-introduces-the-ai-visibility-data-standard-to-connect-ai-scale-with-real-customer-discovery/), December 14: a positioning framework against prompt counts, not a feature.
 - [API platform upgrade](https://www.semrush.com/news/479510-semrush-upgrades-api-platform-empowering-teams-and-ai-agents-with-secure-data/), November 30, and the traffic algorithm update, November 16: not AI visibility.
 - [UK AI Visibility Index](https://www.semrush.com/news/474244-semrush-releases-2026-ai-visibility-index-revealing-its-first-uk-benchmark/), October 13: research.
-- Brand claims fact-checking and off-site briefs in Adobe Brand Visibility: Peec already has equivalents.
 - Customer Success Manager role: outside Product, Engineering and Sales.
 
 ## Limits
@@ -55,3 +57,4 @@ AI visibility only. Semrush belongs to Adobe since April 28, 2026. Semrush Enter
 - The Semrush careers site lists one marketing role and points to Adobe Careers.
 - Adobe shows different posting dates on its search and job pages, so roles are dated by the day we saw them.
 - No Semrush funding round or acquisition was found in the period.
+- business.adobe.com did not respond, so the Adobe Brand Visibility product page and its price were not read. Its release notes and documentation were.

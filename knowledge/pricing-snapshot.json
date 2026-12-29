@@ -25,7 +25,7 @@
       ],
       "faqNote": "Starter and Growth retired in September 2026; $399 and $499 are the prices the FAQ associates with them. FAQ last updated 2026-11-16."
     },
-    "Semrush": {
+    "Adobe + Semrush": {
       "sourceUrl": "https://www.semrush.com/pricing/seo-ai-search/",
       "aiSourceUrl": "https://www.semrush.com/pricing/ai/",
       "freeTrial": "7 days",
@@ -148,6 +148,27 @@
         }
       ],
       "note": "The page advertises 17% off annual billing without a readable annual amount."
+    },
+    "HubSpot": {
+      "sourceUrl": "https://www.hubspot.com/products/aeo",
+      "limitsUrl": "https://knowledge.hubspot.com/seo/set-up-and-analyze-ai-visibility",
+      "freeTrial": "28 days",
+      "plans": [
+        {
+          "name": "HubSpot AEO",
+          "currency": "USD",
+          "monthly": 50,
+          "annualPerMonth": 45,
+          "quoteOnly": false,
+          "limits": {
+            "dailyPrompts": 25,
+            "answersPerMonth": 2500,
+            "defaultEngines": 3,
+            "brands": 1
+          }
+        }
+      ],
+      "note": "Also included in Marketing Hub Professional (25 prompts, 2,500 answers) and Enterprise (50 prompts, 5,000 answers). Extra capacity is sold without a public price. Adobe Brand Visibility price was not readable."
     }
   }
 }

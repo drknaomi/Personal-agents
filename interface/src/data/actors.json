@@ -34,14 +34,15 @@
     "name": "HubSpot",
     "slug": "hubspot",
     "group": "competitor",
-    "move": "Sample move",
+    "move": "Puts AEO in CRM",
     "decision": "Watch",
-    "action": "Sample next action",
+    "action": "Compare entry price with HubSpot",
     "digest": {
       "weekOf": "2026-12-28",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two"
+        "AEO listed at $50 per month",
+        "Six engines, three still in beta",
+        "No AEO role among open jobs"
       ]
     }
   },
@@ -64,14 +65,14 @@
     "name": "OpenAI",
     "slug": "openai",
     "group": "platform",
-    "move": "Sample move",
+    "move": "Opens ChatGPT to brands",
     "decision": "Build",
-    "action": "Sample next action",
+    "action": "Extend ad tracking to new countries",
     "digest": {
-      "weekOf": "2026-12-28",
+      "weekOf": "2026-12-14",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two"
+        "ChatGPT for Marketing launched",
+        "Profound and Ahrefs named as partners"
       ]
     }
   },
@@ -79,14 +80,13 @@
     "name": "Google",
     "slug": "google",
     "group": "platform",
-    "move": "Sample move",
-    "decision": "Watch",
-    "action": "Sample next action",
+    "move": "Opens its AI data",
+    "decision": "Build",
+    "action": "Track ads in Google AI Mode",
     "digest": {
-      "weekOf": "2026-12-28",
+      "weekOf": "2026-12-07",
       "items": [
-        "Sample digest line one",
-        "Sample digest line two"
+        "AI search data added to the API"
       ]
     }
   }
