@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Decision from './Decision.jsx'
 import SignalTitle from './SignalTitle.jsx'
-import { FILTERS, formatDate, signalDate, signalsFor } from './lib.js'
+import { filtersFor, formatDate, signalDate, signalsFor } from './lib.js'
 
 const CONFIDENCE = {
   high: 'High confidence',
@@ -63,10 +63,10 @@ function Signal({ signal }) {
   )
 }
 
-export default function Competitor({ competitor }) {
+export default function Actor({ actor }) {
   const [type, setType] = useState(null)
-  const { name, digest } = competitor
-  const signals = signalsFor(name).filter((s) => type === null || s.type === type)
+  const { name, digest } = actor
+  const signals = signalsFor(actor).filter((s) => type === null || s.type === type)
 
   return (
     <>
@@ -89,7 +89,7 @@ export default function Competitor({ competitor }) {
         )}
       </section>
       <div className="filters" role="group" aria-label="Filter signals">
-        {FILTERS.map((filter) => (
+        {filtersFor(actor).map((filter) => (
           <button
             key={filter.label}
             type="button"

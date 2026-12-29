@@ -1,17 +1,25 @@
 import Decision from './Decision.jsx'
 import SignalTitle from './SignalTitle.jsx'
-import { competitorHref, competitors, keySignalsFor, signalDate } from './lib.js'
+import {
+  TIMELINE_HREF,
+  actorHref,
+  competitors,
+  keySignalsFor,
+  modelUpdates,
+  platforms,
+  signalDate,
+} from './lib.js'
 
-function Card({ competitor }) {
-  const { name, move, decision, action } = competitor
-  const keySignals = keySignalsFor(name)
+function Card({ actor }) {
+  const { name, move, decision, action } = actor
+  const keySignals = keySignalsFor(actor)
 
   return (
     <article className="card">
       <header>
-        <h2>
-          <a href={competitorHref(name)}>{name}</a>
-        </h2>
+        <h3>
+          <a href={actorHref(actor)}>{name}</a>
+        </h3>
         <p className="muted">{move}</p>
       </header>
       {keySignals.length > 0 ? (
@@ -39,17 +47,40 @@ function Card({ competitor }) {
   )
 }
 
+function Section({ title, actors }) {
+  return (
+    <section className="section">
+      <h2>{title}</h2>
+      <div className="cards">
+        {actors.map((actor) => (
+          <Card key={actor.slug} actor={actor} />
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export default function Overview() {
+  const [latest] = modelUpdates
+
   return (
     <>
       <h1>
-        <span>{competitors.length} competitors.</span> <span>{competitors.length} decisions.</span>
+        <span>What changed.</span> <span>What to do.</span>
       </h1>
-      <div className="cards">
-        {competitors.map((competitor) => (
-          <Card key={competitor.name} competitor={competitor} />
-        ))}
-      </div>
+      {latest && (
+        <a className="latest" href={TIMELINE_HREF}>
+          <span className="muted">Latest model update</span>
+          <span className="latest-title">
+            {latest.model}: {latest.title}
+          </span>
+          <time className="date" dateTime={latest.date}>
+            {signalDate(latest)}
+          </time>
+        </a>
+      )}
+      <Section title="Competitors" actors={competitors} />
+      <Section title="AI platforms" actors={platforms} />
     </>
   )
 }

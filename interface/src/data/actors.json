@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Profound",
+    "slug": "profound",
+    "group": "competitor",
+    "move": "Treats agents as buyers",
+    "decision": "Build",
+    "action": "Scope personal agent detection",
+    "digest": {
+      "weekOf": "2026-12-14",
+      "items": [
+        "Launch partner for ChatGPT for Marketing",
+        "Agent visits now tied to conversions",
+        "Google AI clicks shown per page"
+      ]
+    }
+  },
+  {
+    "name": "Adobe + Semrush",
+    "slug": "adobe-semrush",
+    "group": "competitor",
+    "move": "Links AI to traffic",
+    "decision": "Build",
+    "action": "Prototype AI-influenced traffic estimate",
+    "digest": {
+      "weekOf": "2026-12-14",
+      "items": [
+        "Published its AI Visibility Data Standard",
+        "Claims 317M+ AI prompts tracked"
+      ]
+    }
+  },
+  {
+    "name": "HubSpot",
+    "slug": "hubspot",
+    "group": "competitor",
+    "move": "Sample move",
+    "decision": "Watch",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two"
+      ]
+    }
+  },
+  {
+    "name": "AthenaHQ",
+    "slug": "athenahq",
+    "group": "competitor",
+    "move": "Joined Bloomreach",
+    "decision": "Watch",
+    "action": "Review first joint launch, early 2027",
+    "digest": {
+      "weekOf": "2026-11-16",
+      "items": [
+        "Acquired by Bloomreach",
+        "Head of Sales role opened"
+      ]
+    }
+  },
+  {
+    "name": "OpenAI",
+    "slug": "openai",
+    "group": "platform",
+    "move": "Sample move",
+    "decision": "Build",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two"
+      ]
+    }
+  },
+  {
+    "name": "Google",
+    "slug": "google",
+    "group": "platform",
+    "move": "Sample move",
+    "decision": "Watch",
+    "action": "Sample next action",
+    "digest": {
+      "weekOf": "2026-12-28",
+      "items": [
+        "Sample digest line one",
+        "Sample digest line two"
+      ]
+    }
+  }
+]
